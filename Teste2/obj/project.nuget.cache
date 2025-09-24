@@ -1,8 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "3k4IILeDlM0=",
+  "dgSpecHash": "tp2j1aS869Y=",
   "success": true,
-  "projectFilePath": "C:\\Users\\m.vinicius\\Dev\\Repo\\GitHubPessoal\\AvaliacaoAnalista\\Teste2\\Teste2.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\ProjetosEmpresas\\AvaliacaoAnalista\\Teste2\\Teste2.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Windows\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.305\\microsoft.net.sdk.compilers.toolset.9.0.305.nupkg.sha512"
+  ],
   "logs": []
 }

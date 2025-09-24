@@ -5,13 +5,37 @@
     Exemplo: AAABCCDDD -> Retorno : ABCD
  */
 
+using System;
+using System.Text;
+
 namespace Teste1
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Boa sorte!");
+            Console.Write("Digite uma string alfanumérica: ");
+            string input = Console.ReadLine();
+
+
+            if (string.IsNullOrEmpty(input))
+            {
+                Console.WriteLine("String resultante: ");
+                return;
+            }
+
+            StringBuilder result = new StringBuilder();
+            result.Append(input[0]); 
+
+            for (int i = 1; i < input.Length; i++)
+            {
+                if (input[i] != result[result.Length - 1])
+                {
+                    result.Append(input[i]);
+                }
+            }
+
+            Console.WriteLine("String resultante: " + result.ToString());
         }
     }
 }
